@@ -54,6 +54,8 @@ actions = {
 
 ## ۴. نحوه اجرای کدها
 ```bash
+conda env create -f environment.yml && conda activate ailab
+# یا نصب با pip:
 pip install -r requirements.txt
 jupyter notebook city_router_grid.ipynb
 ```

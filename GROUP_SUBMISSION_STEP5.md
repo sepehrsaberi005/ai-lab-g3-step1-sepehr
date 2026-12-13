@@ -25,9 +25,9 @@
 
 | ردیف | نام و نام خانوادگی | پیوند مخزن GitHub | مسیر گام پنجم | تگ رسمی |
 | :---: | :--- | :--- | :---: | :---: |
-| ۱ | **ایلیا آزادپور** | `https://github.com/iliya-azadpour/ai-lab-g3-step1-iliya` | `/step5` | `step5` |
+| ۱ | **ایلیا آزادپور** | `https://github.com/iliya-azadpour-256/ai-lab-g3-step1-iliya` | `/step5` | `step5` |
 | ۲ | **سپهر صابری** | `https://github.com/sepehrsaberi005/ai-lab-g3-step1-sepehr` | `/step5` | `step5` |
-| ۳ | **قاعدیان** | `https://github.com/ghaedian/ai-lab-g3-step1-ghaedian` | `/step5` | `step5` |
+| ۳ | **قاعدیان** | `https://github.com/alimghaedyan/ai-lab-g3-step4-ghaedian` | `/step5` | `step5` |
 | ۴ | **سینا محمد پورپورانی** | `https://github.com/sinamp00/ai-lab-g3-step1-sina` | `/step5` | `step5` |
 
 ---
@@ -39,7 +39,7 @@
    - **Weighted A\* (نسخه سریع، `w=1.5`):** هزینه ترافیک `59.67`، گره بازشده **`91.36`** (**`16.72%` کاهش گره‌های بازشده**).
 2. **لایه یادگیری ماشین (پیش‌بینی بن‌بست روی ۶۰ نقشه تست لایه‌بندی‌شده):**
    - `DummyClassifier` (پایه گام ۴): `Accuracy=0.650, Recall=0.000, F1=0.000`.
-   - `Random Forest` (الگوریتم اصلی ML با ویژگی‌های محلی گراف): **`Accuracy=0.833, Precision=0.824, Recall=0.667, F1=0.737`**.
+   - `Random Forest` (الگوریتم اصلی ML با ویژگی‌های دسترسی محلی): **`Accuracy=0.850, Precision=0.800, Recall=0.762, F1=0.780`**.
 3. **لایه خوشه‌بندی (`k-means` از جلسه ۷ روی ۲۰۰ نقشه شهری):**
    - جداسازی ۳ تیپ نقشه: کم‌مانع روان (`wall_density=0.220`, حل‌پذیری `88.9%`)، پرتراکم چالش‌برانگیز (`wall_density=0.284`, حل‌پذیری `59.8%`) و بن‌بست کامل (`min_local_reach3=1.143`, حل‌پذیری `0%`).
 

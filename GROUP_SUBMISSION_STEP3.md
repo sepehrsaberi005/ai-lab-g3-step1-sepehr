@@ -19,9 +19,9 @@
 
 | ردیف | نام و نام خانوادگی | نقش تخصصی در پروژه | پیوند مخزن GitHub (همان مخزن قبلی) | مسیر گام سوم در مخزن | مستند تخصصی فردی |
 | :---: | :--- | :--- | :--- | :---: | :--- |
-| ۱ | **ایلیا آزادپور** | **نماینده گروه و طراحی** | `https://github.com/iliya-azadpour/ai-lab-g3-step1-iliya` | [`/step3`](https://github.com/iliya-azadpour/ai-lab-g3-step1-iliya/tree/main/step3) | `analytical_questions_spec.md` + گزارش نماینده |
+| ۱ | **ایلیا آزادپور** | **نماینده گروه و طراحی** | `https://github.com/iliya-azadpour-256/ai-lab-g3-step1-iliya` | [`/step3`](https://github.com/iliya-azadpour-256/ai-lab-g3-step1-iliya/tree/master/step3) | `analytical_questions_spec.md` + گزارش نماینده |
 | ۲ | **سپهر صابری** | **کدنویسی و الگوریتم‌ها** | `https://github.com/sepehrsaberi005/ai-lab-g3-step1-sepehr` | [`/step3`](https://github.com/sepehrsaberi005/ai-lab-g3-step1-sepehr/tree/main/step3) | `visualization_and_challenge_spec.md` |
-| ۳ | **قاعدیان** | **داده و ارزیابی** | `https://github.com/ghaedian/ai-lab-g3-step1-ghaedian` | [`/step3`](https://github.com/ghaedian/ai-lab-g3-step1-ghaedian/tree/main/step3) | `descriptive_statistics_report.md` |
+| ۳ | **قاعدیان** | **داده و ارزیابی** | `https://github.com/alimghaedyan/ai-lab-g3-step4-ghaedian` | [`/step3`](https://github.com/alimghaedyan/ai-lab-g3-step4-ghaedian/tree/main/step3) | `descriptive_statistics_report.md` |
 | ۴ | **سینا محمد پورپورانی** | **مستندسازی** | `https://github.com/sinamp00/ai-lab-g3-step1-sina` | [`/step3`](https://github.com/sinamp00/ai-lab-g3-step1-sina/tree/main/step3) | `eda_datasheet.md` |
 
 > مصحح محترم با باز کردن لینک مخزن هر یک از اعضا، پوشه‌های `step1/` و `step2/` و `step3/` را به صورت یکپارچه مشاهده خواهد فرمود. همچنین با دستور `git checkout step3` تگ اختصاصی این گام فراخوانی می‌شود.

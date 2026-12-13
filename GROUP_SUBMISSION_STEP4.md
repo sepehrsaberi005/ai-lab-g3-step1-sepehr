@@ -40,4 +40,14 @@
   - درخت تصمیم عمق آزاد خام: `acc=0.583, f1=0.419` (در عمق ۱۲: `train=1.000, test=0.583`).
   - رفع محدودیت ویژگی خام با `min_end_deg` و `min_local_reach3`: جهش `Decision Tree (max_depth=4)` به **`acc=0.867, prec=0.933, rec=0.667, f1=0.778`** و `k-NN` به **`acc=0.800, f1=0.684`**.
 
+
+
+### پیوند مخازن گیت‌هاب اعضای گروه (گام چهارم، تگ `step4`)
+| ردیف | عضو | پیوند مخزن GitHub | مسیر |
+| :---: | :--- | :--- | :---: |
+| ۱ | **ایلیا آزادپور** | `https://github.com/iliya-azadpour-256/ai-lab-g3-step1-iliya` | `/step4` |
+| ۲ | **سپهر صابری** | `https://github.com/sepehrsaberi005/ai-lab-g3-step1-sepehr` | `/step4` |
+| ۳ | **علی‌محمد قائدیان** | `https://github.com/alimghaedyan/ai-lab-g3-step4-ghaedian` | `/step4` |
+| ۴ | **سینا محمد پورپورانی** | `https://github.com/sinamp00/ai-lab-g3-step1-sina` | `/step4` |
+
 </div>

@@ -7,7 +7,7 @@
 <div dir="rtl">
 
 ### ۱. معماری کد و ساختار ماژول‌ها
-کدهای پیاده‌سازی شده در نوت‌بوک `city_router_search.ipynb` شامل سه ماژول اصلی است:
+کدهای پیاده‌سازی شده در نوت‌بوک `lab2_pathfinding.ipynb` شامل سه ماژول اصلی است:
 1. **ماژول محیط و IO (`generate_city_environment`, `save_city_map`, `load_city_map`):**
    - تولید هم‌زمان ماتریس باینری موانع فیزیکی و ماتریس هزینه‌های ترافیکی با `numpy.random.default_rng`.
    - ذخیره و بارگذاری دیکشنری داده‌ها در قالب استاندارد JSON در مسیر `maps/sample_city_map.json`.

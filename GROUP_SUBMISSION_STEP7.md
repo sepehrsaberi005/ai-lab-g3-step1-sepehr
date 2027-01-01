@@ -24,7 +24,7 @@
 | ۱ | **ایلیا آزادپور** | نماینده و طراحی | `https://github.com/iliya-azadpour-256/ai-lab-g3-step1-iliya` | `/step7` | `step7` |
 | ۲ | **سپهر صابری** | کدنویسی و الگوریتم‌ها | `https://github.com/sepehrsaberi005/ai-lab-g3-step1-sepehr` | `/step7` | `step7` |
 | ۳ | **علی‌محمد قائدیان** | داده و ارزیابی | `https://github.com/alimghaedyan/ai-lab-g3-ghaedian` | `/step7` | `step7` |
-| ۴ | **سینا محمد پورپورانی** | مستندسازی | `https://github.com/sinamp00/ai-lab-g3-step1-sina` | `/step7` | `step7` |
+| ۴ | **سینا محمد پورپورانی** | مستندسازی | `https://github.com/sinamohammadpour/ai-lab-g3-step1-sina` | `/step7` | `step7` |
 
 ### ۳. خلاصه نتایج مقایسه منصفانه پروژه
 1. **لایه مسیریابی (۱۲۹ نقشه حل‌پذیر از ۲۰۰ نقشه):**

@@ -28,7 +28,7 @@
 | ۱ | **ایلیا آزادپور** | `https://github.com/iliya-azadpour-256/ai-lab-g3-step1-iliya` | `/step5` | `step5` |
 | ۲ | **سپهر صابری** | `https://github.com/sepehrsaberi005/ai-lab-g3-step1-sepehr` | `/step5` | `step5` |
 | ۳ | **قاعدیان** | `https://github.com/alimghaedyan/ai-lab-g3-step4-ghaedian` | `/step5` | `step5` |
-| ۴ | **سینا محمد پورپورانی** | `https://github.com/sinamp00/ai-lab-g3-step1-sina` | `/step5` | `step5` |
+| ۴ | **سینا محمد پورپورانی** | `https://github.com/sinamohammadpour/ai-lab-g3-step1-sina` | `/step5` | `step5` |
 
 ---
 

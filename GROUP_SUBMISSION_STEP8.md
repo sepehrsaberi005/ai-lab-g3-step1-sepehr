@@ -24,7 +24,7 @@
 | ۱ | **ایلیا آزادپور** | نماینده و طراحی | `https://github.com/iliya-azadpour-256/ai-lab-g3-step1-iliya` | `/step8` | `step8` |
 | ۲ | **سپهر صابری** | کدنویسی و الگوریتم‌ها | `https://github.com/sepehrsaberi005/ai-lab-g3-step1-sepehr` | `/step8` | `step8` |
 | ۳ | **علی‌محمد قائدیان** | داده و ارزیابی | `https://github.com/alimghaedyan/ai-lab-g3-ghaedian` | `/step8` | `step8` |
-| ۴ | **سینا محمد پورپورانی** | مستندسازی | `https://github.com/sinamp00/ai-lab-g3-step1-sina` | `/step8` | `step8` |
+| ۴ | **سینا محمد پورپورانی** | مستندسازی | `https://github.com/sinamohammadpour/ai-lab-g3-step1-sina` | `/step8` | `step8` |
 
 ### ۳. خلاصه یافته‌های تحلیل خطا و سوگیری
 - **خطاهای خارج‌ازنمونه `Random Forest` (تقسیم `5-Fold` با `rs=42`):** **`14` بن‌بست از دست رفته (`FN`)** و **`4` هشدار اشتباه (`FP`)**.

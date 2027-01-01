@@ -32,7 +32,7 @@
 | ۱ | **ایلیا آزادپور** | نماینده و طراحی | `https://github.com/iliya-azadpour-256/ai-lab-g3-step1-iliya` | `/step9` | `step9` |
 | ۲ | **سپهر صابری** | کدنویسی و الگوریتم‌ها | `https://github.com/sepehrsaberi005/ai-lab-g3-step1-sepehr` | `/step9` | `step9` |
 | ۳ | **علی‌محمد قائدیان** | داده و ارزیابی | `https://github.com/alimghaedyan/ai-lab-g3-ghaedian` | `/step9` | `step9` |
-| ۴ | **سینا محمد پورپورانی** | مستندسازی | `https://github.com/sinamp00/ai-lab-g3-step1-sina` | `/step9` | `step9` |
+| ۴ | **سینا محمد پورپورانی** | مستندسازی | `https://github.com/sinamohammadpour/ai-lab-g3-step1-sina` | `/step9` | `step9` |
 
 ### ۴. برنامه ویدیوی ارائه نهایی (۴۰ تا ۶۰ دقیقه — اسلاید ۳۷)
 - **ایلیا آزادپور (۱۰–۱۵ دقیقه):** مسئله، `PEAS`، محیط دولایه، گام ۱ تا ۳ و طراحی روش‌ها.
